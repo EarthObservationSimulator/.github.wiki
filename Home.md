@@ -29,6 +29,9 @@ Presently there are 3 packages (and corresponding repos):
 * Start a new package called as MissionEvaluator, whose function is to provide evaluation of mission data (coverage metrics, revisit time, new proposed metrics, etc.)
 * Utilize the visualization scripts in the EOSim GUI (2d and animations based) to provide visualization of the mission data.
 
+**Compatibility with TAT-C**
+* Start using `pydantic`, `typing`, `uuid`, `enum` and `geojson_pydantic` packages in a similar way to how it has been used in [TAT-C](https://github.com/code-lab-org/tatc/tree/main/app/tatc_app) (see the `schemas.py` files).
+
 # Planned Milestones
 
 
