@@ -31,6 +31,7 @@ Presently there are 3 packages (and corresponding repos):
 
 **Compatibility with TAT-C**
 * Start using `pydantic`, `typing`, `uuid`, `enum` and `geojson_pydantic` packages in a similar way to how it has been used in [TAT-C](https://github.com/code-lab-org/tatc/tree/main/app/tatc_app) (see the `schemas.py` files).
+[docs link](https://tatc.readthedocs.io/en/latest/api_reference/schemas/index.html)
 
 # Planned Milestones
 
