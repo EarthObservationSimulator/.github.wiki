@@ -8,13 +8,13 @@ _From email correspondence with Paul_
 
 `geojson-pydantic` supplies some of the pydantic schemas conforming to the GeoJSON standard.
 
-**Others:**
+**Other supporting libraries:**
 
 `typing`, `typing_extensions`, `enum`,  `uuid`
 
 `fastapi_utils` provides the APIModel schema which helps align schemas with web APIs. For example, pythonic convention uses snake case for variables (my_attribute) while web services more commonly use camel case (myAttribute) – APIModel automatically provides aliases for all snake case variables. There may be some other benefits bit it is largely for ease of use rather than new functionality.
 
-**functionality is (in order of importance): **
+**Functionality is (in order of importance):**
 
 1. serialization/deserialization from JSON, 
 2. validation checks, 
