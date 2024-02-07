@@ -26,13 +26,14 @@ Presently there are 3 packages (and corresponding repos):
 
 **EOSim GUI**
 * Archive the EOSim GUI package.
-* Start a new package called as MissionEvaluator, whose function is to provide evaluation of mission data (coverage metrics, revisit time, new proposed metrics, etc.)
+* Start a new package called as `MissionEvaluator`, whose function is to provide evaluation of mission data (coverage metrics, revisit time, new proposed metrics, etc.)
 * Utilize the visualization scripts in the EOSim GUI (2d and animations based) to provide visualization of the mission data.
 
 **Compatibility with TAT-C**
 * Start a new `SystemModelPy` library, which would contain the schemas for initialization of the various objects used in EO-Sim, such as Satellite, Orbit, etc. This would also be used by the D-SHIELD Planner.
 * Start using `pydantic`, `typing`, `uuid`, `enum` and `geojson_pydantic` packages in a similar way to how it has been used in [TAT-C](https://github.com/code-lab-org/tatc/tree/main/app/tatc_app) (see the `schemas.py` files).
 [docs link](https://tatc.readthedocs.io/en/latest/api_reference/schemas/index.html)
+and [NOS-T](https://github.com/code-lab-org/nost-tools/blob/main/examples/firesat/satellites/constellation_config_files/schemas.py)
 
 # Planned Milestones
 
