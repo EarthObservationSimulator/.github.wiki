@@ -1,6 +1,6 @@
 This page outlines the approach to use JSON schema for providing an user-interface for the python-based packages. It is based on the work by [Prof Paul Grogan](https://search.asu.edu/profile/4830700) on the [TAT-C](https://github.com/code-lab-org/tatc) and [NOS-T](https://nost-tools.readthedocs.io/en/latest/) projects.
 
-_From Paul's email correspondence_
+_From email correspondence with Paul_
 
 **Primary supporting libraries:**
 
@@ -34,8 +34,8 @@ In TAT-C, the `src/tatc` folder is for the Python library; `app/` is source code
 
 For NOS-T, `nost_tools/` is the root directory for the library (functionally similar to `src/tatc`) and `examples/` has some example applications that rely on the base library. The `nost_tools/schemas.py` defines base schemas for messages exchanged between applications. Any example application will need application-specific events that could also be defined with other schemas to establish a standard format.
 
+_Relevant publication:_ 
 
-
-_Relevant publication:_ Paul T. Grogan, Josue I. Tapiaa, "Using JSON Schema to define a system modeling vocabulary: The Tradespace Analysis Tool for Constellations (TAT-C)", 2023 Conference on Systems Engineering Research.
+* Paul T. Grogan, Josue I. Tapiaa, "Using JSON Schema to define a system modeling vocabulary: The Tradespace Analysis Tool for Constellations (TAT-C)", 2023 Conference on Systems Engineering Research.
 [Grogan_CSER23_TATC.pdf](https://github.com/EarthObservationSimulator/.github/files/14200720/Grogan_CSER23_TATC.pdf)
 
