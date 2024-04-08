@@ -22,7 +22,7 @@ Presently there are 3 packages (and corresponding repos):
 **OrbitPy**
 * Disband the `propcov` package.
 * Switch to third-party orbit-propagation libraries (e.g., skyfield, GMAT) for high fidelity orbit propagation calculations. OrbitPy shall only provide a wrapper, which can produce propagation data at a standard format, for limited set of coordinate frames.
-* Core coverage library would be provided through the `CoverageKinematics` library (under dev). OrbitPy shall provide an wrapper (which shall also function as the Earth coverage applications layer).
+* Core coverage library would be provided through the `CoverageKinematics` library (under dev). OrbitPy shall provide an wrapper (which shall also function as the Earth coverage applications layer). (How about GNSS-R coverage?) 
 
 **EOSim GUI**
 * Archive the EOSim GUI package.
@@ -40,3 +40,13 @@ and [NOS-T](https://github.com/code-lab-org/nost-tools/blob/main/examples/firesa
 
 # Task breakdown
 
+## Increasing (propagation & coverage calculation) accuracy
+
+* (Automated) Grab nearest available TLE, and use for orbit propagation
+* Incorporation of SKyField propagators
+* GNSS-R coverage calculations with elliptical Earth approximation
+
+## Coverage Kinematics Library 
+
+
+## Earth Coverage applications layer (wrapper) of the Coverage Kinematics library (OrbitPy)
