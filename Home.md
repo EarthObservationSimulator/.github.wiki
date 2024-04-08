@@ -40,13 +40,13 @@ and [NOS-T](https://github.com/code-lab-org/nost-tools/blob/main/examples/firesa
 
 # Task breakdown
 
-## Increasing (propagation & coverage calculation) accuracy
+** Increasing (propagation & coverage calculation) accuracy **
 
 * (Automated) Grab nearest available TLE, and use for orbit propagation
 * Incorporation of SKyField propagators
 * GNSS-R coverage calculations with elliptical Earth approximation
 
-## Coverage Kinematics Library 
+** Coverage Kinematics Library ** 
 
 
-## Earth Coverage applications layer (wrapper) of the Coverage Kinematics library (OrbitPy)
+** Earth Coverage applications layer (wrapper) of the Coverage Kinematics library (OrbitPy) **
